@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T18:10:11Z",
+  "last_updated": "2026-12-08T17:32:26Z",
   "scoring_version": "v3.0",
-  "count": 278,
+  "count": 279,
   "seen_guids": [
     "news-article::https://news.google.com/rss/articles/CBMibkFVX3lxTFBWcjh4LWRVcVduTVhhZGNnenFVN2doYlhueWFuT0o4akhvODJwRmVmTVlVYmtRd2hUYm1rbmtMYUlLaDhMaDZTU1hnME9fUzhhRXVKMS1pcFhEU1kzTTh0cDcxTkFZNDRiVmZ4Q293?oc=5",
     "news-article::https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0ZsTXRjTWtBZWFOemRBb2tCbktaOWYxN3BMazluOWNUQ3o0eGMtRmxOUTRBV0J6NndDMkFRNnpwY0N2bFVndHZNVFNHb3Y5enlvM2dwSmxaZUphZktMdDNnblM5Ql9VWjFmcmIxMV9nVlVhdUNoY0RzbEYyZVROaUQwcWVqSjZ4TVJyM3ZvZUktWFl0OFliNE5fQXhQUjV3OVdkTEFXUVE?oc=5",
@@ -457,7 +457,11 @@
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16f6818e5c4a8ab5d7f3407655b85a&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16f6818e5c4a8ab5d7f3407655b85a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16f6818e5c4a8ab5d7f3407655b85a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fhideo-kojima-reviews-zach-cregger-s-resident-evil%2far-AA2e4vU1&c=8445704819004306233&mkt=en-us",
-    "news-article::https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNjFRLTNnUDBGbG5kdy1xVGVhMTZ0Y1RWT2RKNlNvLTFXTzNUeDdKZ0FmclpxQTdpS1Rmb3Z2WmZuSEFmUWpNaTVLcTlMNVFJTVVGSEFvaFNEbEgtcUdTcWFJSnNlVkZnWlB5MjJBeUZBQ1Y2bHhYMEdR?oc=5"
+    "news-article::https://news.google.com/rss/articles/CBMiekFVX3lxTE5SNjFRLTNnUDBGbG5kdy1xVGVhMTZ0Y1RWT2RKNlNvLTFXTzNUeDdKZ0FmclpxQTdpS1Rmb3Z2WmZuSEFmUWpNaTVLcTlMNVFJTVVGSEFvaFNEbEgtcUdTcWFJSnNlVkZnWlB5MjJBeUZBQ1Y2bHhYMEdR?oc=5",
+    "x-status::2116833591044796485",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183f28655c40a2a0004e9d3ec62952&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183f28655c40a2a0004e9d3ec62952&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b183f28655c40a2a0004e9d3ec62952&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
@@ -5946,6 +5950,28 @@
       "kojima_recommended_at": "2025-08-30",
       "kojima_sources_json": "[{\"label\": \"X (@HIDEO_KOJIMA_EN)\", \"type\": \"x_review\", \"url\": \"https://x.com/HIDEO_KOJIMA_EN/status/1961714103078060448\", \"date\": \"2025-08-30\"}]",
       "content_hash": "cbda6677fbf793c902f8ce77e9b33d39c4a68de2d8caf1e86409dafe1d07adf7"
+    },
+    {
+      "title": "Clayface",
+      "year": "0000",
+      "tmdb_id": "",
+      "director": "",
+      "runtime": "",
+      "genres": [],
+      "poster": "",
+      "plot": "",
+      "kojima_score": 3,
+      "kojima_tier": "Liked",
+      "kojima_review": "Watched “Clayface.” I wasn’t familiar with the character from DC, but I enjoyed the film. I’ve always loved the science fiction films of the 1950s and ’60s, particularly those about lonely men who gradually transform into something monstrous through scientific experiments, accidents, clinical trials, and the like. Richard Matheson’s novel “The Shrinking Man” (1956), and films such as “The Fly” (1958) and “4D Man” (1959). The facial disfigurement also reminded me of “Eyes Without a Face” (1959), “The Face of Another” (1966), and “The Skin I Live In” (2011). As a body horror film, “Clayface” will undoubtedly be compared to “The Fly” (1986) and “The Substance” (2024). But this is the story of a method actor who can become anyone through his performances, only to suffer a disfiguring facial injury and eventually gain the extraordinary ability to physically transform into anyone. Whether you see it as the story of a man who takes his revenge and descends into villainy, or as a tragedy, changes the very face of the film. While I was there, I also picked up a reprint of the original theatrical pamphlet for “The Man Who Stole the Sun.”",
+      "kojima_word_count": 192,
+      "kojima_is_dismissal": "no",
+      "kojima_sentiment_summary": "He clearly enjoyed the film and connected it thoughtfully to his favorite classic sci-fi and body horror themes.",
+      "kojima_score_breakdown": "Liked (3/5) - He clearly enjoyed the film and connected it thoughtfully to his favorite classic sci-fi and body horror themes.",
+      "kojima_primary_url": "https://x.com/HIDEO_KOJIMA_EN/status/2116833591044796485",
+      "kojima_primary_source": "X (@HIDEO_KOJIMA_EN)",
+      "kojima_recommended_at": "2026-11-01",
+      "kojima_sources_json": "[{\"label\": \"X (@HIDEO_KOJIMA_EN)\", \"type\": \"x_review\", \"url\": \"https://x.com/HIDEO_KOJIMA_EN/status/2116833591044796485\", \"date\": \"2026-11-01\"}]",
+      "content_hash": "9a3c18f70b9684a6b3f67b831b85e6deceb8ed2832366efa5e2861acb08cbe01"
     },
     {
       "title": "Cross of Iron",
