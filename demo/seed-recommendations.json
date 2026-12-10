@@ -467,7 +467,11 @@
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19b13765fc45b9be0d7bcc339755f6&url=https%3a%2f%2fwww.gamespot.com%2farticles%2fspider-man-brand-new-day-wins-over-hideo-kojima-then-conquers-the-box-office%2f&c=11641781114491222337&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19b13765fc45b9be0d7bcc339755f6&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19b13765fc45b9be0d7bcc339755f6&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
-    "https://x.com/HIDEO_KOJIMA_EN/status/2116833591044796485"
+    "https://x.com/HIDEO_KOJIMA_EN/status/2116833591044796485",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b1e6432ee4feea4c8afa3b3aa369e&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b1e6432ee4feea4c8afa3b3aa369e&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b1e6432ee4feea4c8afa3b3aa369e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b1e6432ee4feea4c8afa3b3aa369e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fhideo-kojima-officially-reviews-dc-s-clayface-movie%2far-AA2gyU8Q&c=10696728817330119135&mkt=en-us"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
