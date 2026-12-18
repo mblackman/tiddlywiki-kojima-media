@@ -3,9 +3,6 @@
   "scoring_version": "v3.0",
   "count": 279,
   "seen_guids": [
-    "news-article::https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEhNZUppWGZ0dzF3U2xYWDJ6ZV95eGtDMnBWXzhvZ1VhUWJKTVFjbUR1TVlTTFgzaHBGTnlfRGtNdHVGQ0k5SE5YM2RfMFI4VEluRDczWENjbjM2QXdfbDdfQTk1QUt0V2hIUHNZNGpyMGg1UTdsbHNYQ2pUd2VNY3BuQlBsZw?oc=5",
-    "news-article::https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ0hFVk5sVkxjelc4OUVCbXVwQjRtVzBjeTZMVmNyeXlOOGs5Y3dKdlJZRm9fdWhWRTNLMDAzMFlKZHNMaHhRci1KMFl5aXFkZEpmWnlSWWYwTThhSy10WWZ3bEZET0lGcFl2QmZnM3VRNGdZS0JmMC1tazdvUlB2ampmWVZtTXpGTmVHN1U2RkVqaTBSVV81eks0dlR4cnFRc0tCUXF1b2p3ZVd4dFJGT1JwYV83X1VxNXlFUHFRYW1ESzVDUmFTNjhQUC1mOXZwNkh5X3dCc1dZbnE5ak4zeEsydnEwNkM2a0E?oc=5",
-    "https://junkerhq.net/favoritefilms.html",
     "https://editorial.rottentomatoes.com/article/death-stranding-director-hideo-kojimas-five-favorite-films/",
     "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies/",
     "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies",
@@ -502,7 +499,10 @@
     "news-article::https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV0ZsTXRjTWtBZWFOemRBb2tCbktaOWYxN3BMazluOWNUQ3o0eGMtRmxOUTRBV0J6NndDMkFRNnpwY0N2bFVndHZNVFNHb3Y5enlvM2dwSmxaZUphZktMdDNnblM5Ql9VWjFmcmIxMV9nVlVhdUNoY0RzbEYyZVROaUQwcWVqSjZ4TVJyM3ZvZUktWFl0OFliNE5fQXhQUjV3OVdkTEFXUVE?oc=5",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22be3e6aee45cf8ac6ea582db21181&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d21c2f31448799daa68531c4e5e4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d21c2f31448799daa68531c4e5e4&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us"
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d21c2f31448799daa68531c4e5e4&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251e8e7bc2447db92fac07769541b0&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0FSaHp0U1hPcnRaTzFtd21CLXpSaGpoVVQ2OXpBUDhUbmt6amZhTEppbDl1UTRROVBwRkpmbVdwallwMWRXZ0xPM2FEUDVuaUt5TUc5YjJrTU1mR0ZtZkxCRE1pdlBOTzJVaXNEQVd3NG1SeERZLVA5UTVfZGpfZm5wMm5Ncy05SDBITFhHQVZqcnd0WVgyZkZPMG9iY0xINURJZmJDTU5BSUU?oc=5",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251e8e7bc2447db92fac07769541b0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
