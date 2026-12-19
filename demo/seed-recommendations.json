@@ -3,10 +3,6 @@
   "scoring_version": "v3.0",
   "count": 279,
   "seen_guids": [
-    "https://editorial.rottentomatoes.com/article/death-stranding-director-hideo-kojimas-five-favorite-films/",
-    "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies/",
-    "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies",
-    "https://editorial.rottentomatoes.com/article/death-stranding-director-hideo-kojimas-five-favorite-films",
     "https://x.com/HIDEO_KOJIMA_EN/status/2003991270080106522",
     "x-status::2003991270080106522",
     "https://www.criterion.com/shop/collection/579-hideo-kojima-s-closet-picks",
@@ -502,7 +498,11 @@
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23d21c2f31448799daa68531c4e5e4&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251e8e7bc2447db92fac07769541b0&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
     "news-article::https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR0FSaHp0U1hPcnRaTzFtd21CLXpSaGpoVVQ2OXpBUDhUbmt6amZhTEppbDl1UTRROVBwRkpmbVdwallwMWRXZ0xPM2FEUDVuaUt5TUc5YjJrTU1mR0ZtZkxCRE1pdlBOTzJVaXNEQVd3NG1SeERZLVA5UTVfZGpfZm5wMm5Ncy05SDBITFhHQVZqcnd0WVgyZkZPMG9iY0xINURJZmJDTU5BSUU?oc=5",
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251e8e7bc2447db92fac07769541b0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us"
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b251e8e7bc2447db92fac07769541b0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266902fd384efcadd5ba7fb6f136e2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266902fd384efcadd5ba7fb6f136e2&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEhNZUppWGZ0dzF3U2xYWDJ6ZV95eGtDMnBWXzhvZ1VhUWJKTVFjbUR1TVlTTFgzaHBGTnlfRGtNdHVGQ0k5SE5YM2RfMFI4VEluRDczWENjbjM2QXdfbDdfQTk1QUt0V2hIUHNZNGpyMGg1UTdsbHNYQ2pUd2VNY3BuQlBsZw?oc=5",
+    "https://junkerhq.net/favoritefilms.html"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
