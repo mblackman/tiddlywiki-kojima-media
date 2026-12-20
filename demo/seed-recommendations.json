@@ -3,12 +3,6 @@
   "scoring_version": "v3.0",
   "count": 279,
   "seen_guids": [
-    "https://x.com/HIDEO_KOJIMA_EN/status/2003991270080106522",
-    "x-status::2003991270080106522",
-    "https://www.criterion.com/shop/collection/579-hideo-kojima-s-closet-picks",
-    "https://x.com/HIDEO_KOJIMA_EN/status/1991138710004580810",
-    "x-status::1991138710004580810",
-    "https://x.com/HIDEO_KOJIMA_EN/status/2011391855649591597",
     "x-status::2011391855649591597",
     "https://x.com/HIDEO_KOJIMA_EN/status/1993826694642499884",
     "x-status::1993826694642499884",
@@ -502,7 +496,13 @@
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266902fd384efcadd5ba7fb6f136e2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266902fd384efcadd5ba7fb6f136e2&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
     "news-article::https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEhNZUppWGZ0dzF3U2xYWDJ6ZV95eGtDMnBWXzhvZ1VhUWJKTVFjbUR1TVlTTFgzaHBGTnlfRGtNdHVGQ0k5SE5YM2RfMFI4VEluRDczWENjbjM2QXdfbDdfQTk1QUt0V2hIUHNZNGpyMGg1UTdsbHNYQ2pUd2VNY3BuQlBsZw?oc=5",
-    "https://junkerhq.net/favoritefilms.html"
+    "https://junkerhq.net/favoritefilms.html",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc114905499d9edbe8a5921dcd32&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27bc114905499d9edbe8a5921dcd32&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "https://editorial.rottentomatoes.com/article/death-stranding-director-hideo-kojimas-five-favorite-films",
+    "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies/",
+    "https://editorial.rottentomatoes.com/article/death-stranding-director-hideo-kojimas-five-favorite-films/",
+    "https://www.slashfilm.com/1882898/hideo-kojima-favorite-movies"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
