@@ -3,9 +3,6 @@
   "scoring_version": "v3.0",
   "count": 279,
   "seen_guids": [
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ae7313967f44b2d959be9ccd42721e2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhideo-kojima-praises-zach-creggers-resident-evil-movie-for-capturing-the-feel-of-the-games%2far-AA2eddyh&c=11159712688213892728&mkt=en-us",
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ae7313967f44b2d959be9ccd42721e2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhideo-kojima-reviews-zach-creggers-resident-evil%2far-AA2e4vU1&c=15798090173108317776&mkt=en-us",
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ae7313967f44b2d959be9ccd42721e2&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-reviews-resident-evil-194251263.html&c=15488416906198986186&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ae7313967f44b2d959be9ccd42721e2&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fhideo-kojima-gives-tom-cruise-093924758.html&c=1756770837928666238&mkt=en-us",
     "news-article::https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3o0UjhrM0ZycUpyUXlwbW1Pd2oyUUF0Umx4LU5TNkRYRmtMZ0pvVWhHRU1YX3J5Zzk0WTBDUDZpaTdwd1V3aHRpbHhZLXRYMUxtRnZuRGpQQzJacVQxbHFxalZWdXZmX3ZZVUh1bTVPUUFaVXJ0dlVaanlhWDBWbGZhNHZOWjBoWk5kX0dCNmh1VFE2REhHTEg0X2JUdDA?oc=5",
     "letterboxd-review-1144896286",
@@ -502,7 +499,10 @@
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33c2b0e46840a19a2581aa4fe14cbf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b365cdc329745edb145bd1e7dc60ebb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us",
     "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b365cdc329745edb145bd1e7dc60ebb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fhideo-kojima-reviews-zach-cregger-s-resident-evil%2far-AA2e4vU1&c=8445704819004306233&mkt=en-us",
-    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b365cdc329745edb145bd1e7dc60ebb&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us"
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b365cdc329745edb145bd1e7dc60ebb&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37b670eb25463c9551170e844dd9b0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fhideo-kojima-reviews-zach-cregger-s-resident-evil%2far-AA2e4vU1&c=8445704819004306233&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37b670eb25463c9551170e844dd9b0&url=https%3a%2f%2fwww.yahoo.com%2fentertainment%2fmovies%2farticles%2fclayface-gets-coveted-long-hideo-125338914.html&c=4872800944748231703&mkt=en-us",
+    "news-article::http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b37b670eb25463c9551170e844dd9b0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fentertainment%2fmovies%2fclayface-gets-a-coveted-long-hideo-kojima-review-i-enjoyed-the-film%2far-AA2gAtov&c=17501838389682069864&mkt=en-us"
   ],
   "poster_checked_slugs": [
     "12-angry-men::1957",
